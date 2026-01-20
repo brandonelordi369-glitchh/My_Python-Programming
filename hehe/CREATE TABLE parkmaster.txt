@@ -1,0 +1,4 @@
+CREATE TABLE parkmaster (pid INT PRIMARY KEY, pname VARCHAR(50), level VARCHAR(20), freespace VARCHAR(10), vehicleno VARCHAR(20), days INT, payment FLOAT);
+
+
+CREATE TABLE vehicle (vid INT PRIMARY KEY, vname VARCHAR(50), purchase_date DATE);

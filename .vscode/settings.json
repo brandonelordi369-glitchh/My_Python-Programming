@@ -1,0 +1,19 @@
+{
+    // "editor.fontLigatures": "'calt'",
+    "workbench.colorCustomizations": {
+        "[One Dark Pro Night Fla]": {
+            "activityBar.background": "#0f1011",
+            "sideBar.background": "#0c0e0f",
+            "editor.background": "#080808",
+            "terminal.background": "#000000",
+            "statusBar.background": "#000000a6",
+            "panel.background":"#111113"
+            }
+        
+    },
+    "python.analysis.typeCheckingMode": "basic",
+    "python.analysis.autoImportCompletions": true,
+    "python.REPL.enableREPLSmartSend": false,
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "python-envs.pythonProjects": [],
+}
