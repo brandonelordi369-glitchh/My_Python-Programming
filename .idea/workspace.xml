@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="4107bec5-abd4-4f65-acc9-3423ff846dac" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/PYTHON-PROGRAMMING.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/PYTHON-PROGRAMMING.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Python IDLEprograms/O-O-P/Constructors.py" beforeDir="false" afterPath="$PROJECT_DIR$/Python IDLEprograms/O-O-P/Constructors.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Python IDLEprograms/O-O-P/Getters &amp; Setters.py" beforeDir="false" afterPath="$PROJECT_DIR$/Python IDLEprograms/O-O-P/Getters &amp; Setters.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Python IDLEprograms/O-O-P/magic^dunder_methods.py" beforeDir="false" afterPath="$PROJECT_DIR$/Python IDLEprograms/O-O-P/magic^dunder_methods.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Python IDLEprograms/dictionary methods.py" beforeDir="false" afterPath="$PROJECT_DIR$/Python IDLEprograms/dictionary methods.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Python IDLEprograms/test1.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Python IDLEprograms/test2nd.py" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="3HWS631uCsAkw81m2fFmOQcYr7d" />
+  <component name="ProjectViewState">
+    <option name="autoscrollToSource" value="true" />
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.Exceptions Handling in python.executor": "Run",
+    "Python.test3.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "editor.preferences.fonts.default"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-PY-262.9437.214" />
+        <option value="bundled-python-sdk-821f704e66d9-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.9437.214" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="4107bec5-abd4-4f65-acc9-3423ff846dac" name="Changes" comment="" />
+      <created>1785982155018</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1785982155018</updated>
+      <workItem from="1785982157919" duration="415000" />
+      <workItem from="1785982623445" duration="60000" />
+      <workItem from="1785994362081" duration="2515000" />
+      <workItem from="1786017305424" duration="59000" />
+      <workItem from="1787052008758" duration="390000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/PYTHON_PROGRAMMING$test3.coverage" NAME="test3 Coverage Results" MODIFIED="1785995289649" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/test_programs" />
+    <SUITE FILE_PATH="coverage/PYTHON_PROGRAMMING$Exceptions_Handling_in_python.coverage" NAME="Exceptions Handling in python Coverage Results" MODIFIED="1787052377517" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Python IDLEprograms" />
+  </component>
+</project>

@@ -55,7 +55,7 @@
 #     return tup0
 
 
-# d = "I Love Islam."
+# d = "I Love India."
 # func0 = k2(d)
 # print(func0)
 

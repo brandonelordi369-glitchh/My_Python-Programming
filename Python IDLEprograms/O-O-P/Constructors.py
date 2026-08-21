@@ -18,7 +18,7 @@ b.info()
 print('\n')
 
 # try:
-#     c = Employees("Saqlain", "a Documentary Creator", "OMG", "& he's very good.")
+#     c = Employees("The WillPower Star", "a Documentary Creator", "OMG", "& he's very good.")
 #     c.info()
 # except Exception as e:
 #     print(e)                  

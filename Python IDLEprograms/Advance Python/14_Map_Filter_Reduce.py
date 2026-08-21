@@ -23,6 +23,8 @@ def even(n):
 onlyEven= filter(even, l)
 print(list(onlyEven))
 
+sirfEven = filter(lambda n: n%2==0, l)
+print(list(sirfEven))
 
 # Reduce Example
 # Reduce applies a rolling computation to sequential pair of elements.

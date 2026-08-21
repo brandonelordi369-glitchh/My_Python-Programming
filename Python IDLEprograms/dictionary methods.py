@@ -15,11 +15,11 @@ print('\n')
 This method updates the value of the key provided to it if the item 
 already prent in the dictionary, else it creates a new key-value pair.
 """
-ep = {1013: "KKD", 1015: "", 1020: "Saqlain_Khan"}
+ep = {1013: "KKD", 1015: "", 1020: "Brandon"}
 dict1.update(ep)
 print(dict1)
 
-dict1.update({1015: "Azharji"})
+dict1.update({1015: "Anshuman"})
 print(dict1)
 print(ep)
 

@@ -18,7 +18,6 @@ print(l)
 
 
 newl = list(map(lambda x: x ** 3, l))
-
 print(newl)
 
 
@@ -31,7 +30,6 @@ print(newl)
 # print(newnewl)
 
 fiill = tuple(filter(lambda a: a > 4, l))
-
 print(fiill)
 
 
@@ -48,5 +46,4 @@ print(fiill)
 # sum = reduce(mysum, l)
 
 sum = reduce(lambda x, y: x + y, l)
-
 print(sum)
