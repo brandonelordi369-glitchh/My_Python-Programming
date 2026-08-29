@@ -1,0 +1,3 @@
+f = open("mytext.txt", "r")
+content = f.read()
+print(content)

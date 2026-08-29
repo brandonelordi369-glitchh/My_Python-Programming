@@ -10,3 +10,9 @@ print(table_of_five, "\n")
 print("Using dict() initialization ~")
 table_dict = dict((x, 5 * x) for x in range(1, 11))
 print(table_dict)
+
+'''
+The first one is dictionary comprehension; the second one is dict() construction from key-value pairs.
+ Dictionary comprehension uses {} syntax,
+ but the same result can also be constructed with dict() using an iterable/generator of key-value pairs.
+'''
