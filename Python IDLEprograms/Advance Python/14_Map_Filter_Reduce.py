@@ -16,14 +16,17 @@ print(list(sqlist))
 # Filter creates a list of items for which the function returns true
 
 def even(n):
-    if (n%2 == 0):
+    '''
+    if (n % 2 == 0):
         return True 
     return False
+    '''
+    return (n % 2 == 0)
 
 onlyEven= filter(even, l)
 print(list(onlyEven))
 
-sirfEven = filter(lambda n: n%2==0, l)
+sirfEven = filter(lambda n: n % 2 == 0, l)
 print(list(sirfEven))
 
 # Reduce Example

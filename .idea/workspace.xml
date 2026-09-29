@@ -5,17 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="4107bec5-abd4-4f65-acc9-3423ff846dac" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/PYTHON-PROGRAMMING.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/PYTHON-PROGRAMMING.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Python IDLEprograms/O-O-P/Constructors.py" beforeDir="false" afterPath="$PROJECT_DIR$/Python IDLEprograms/O-O-P/Constructors.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Python IDLEprograms/O-O-P/Getters &amp; Setters.py" beforeDir="false" afterPath="$PROJECT_DIR$/Python IDLEprograms/O-O-P/Getters &amp; Setters.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Python IDLEprograms/O-O-P/magic^dunder_methods.py" beforeDir="false" afterPath="$PROJECT_DIR$/Python IDLEprograms/O-O-P/magic^dunder_methods.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Python IDLEprograms/dictionary methods.py" beforeDir="false" afterPath="$PROJECT_DIR$/Python IDLEprograms/dictionary methods.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Python IDLEprograms/test1.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Python IDLEprograms/test2nd.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/File I?O/reading_file.py" beforeDir="false" afterPath="$PROJECT_DIR$/File I?O/reading_file.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Python IDLEprograms/Advance Python/14_Map_Filter_Reduce.py" beforeDir="false" afterPath="$PROJECT_DIR$/Python IDLEprograms/Advance Python/14_Map_Filter_Reduce.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -46,14 +38,14 @@
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "main",
     "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "editor.preferences.fonts.default"
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
   }
 }]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-PY-262.9437.214" />
-        <option value="bundled-python-sdk-821f704e66d9-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.9437.214" />
+        <option value="bundled-python-sdk-eff1e8def5f5-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10315.174" />
       </set>
     </attachedChunks>
   </component>
